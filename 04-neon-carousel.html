@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="ai_tag" content="ai_wv"><title>Neon Prize Carousel · Banking Demo</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;-webkit-text-size-adjust:100%}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:transparent;color:var(--ink);padding:14px;padding-top:max(14px,env(safe-area-inset-top));padding-bottom:max(14px,env(safe-area-inset-bottom));padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));display:flex;align-items:center;justify-content:center;--ink:#123c35;--muted:#63796c;--accent:#126b50;--paper:#f9fbf5;--line:#d8e5d8;--tint:#e6f0df;--gold:#e7ba62;--on:#fff}
+.card{position:relative;width:100%;max-width:420px;height:100%;max-height:730px;min-height:0;padding:22px;display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:26px;box-shadow:0 18px 60px #123c3520}.close{position:absolute;right:10px;top:10px;width:36px;height:36px;z-index:3;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);font-size:23px;cursor:pointer}.brand{font-size:10px;letter-spacing:2.5px;font-weight:800;color:var(--accent);margin:2px 35px 14px 0}.pill{display:inline-flex;width:max-content;font-size:9px;letter-spacing:.8px;border:1px solid var(--line);padding:5px 8px;border-radius:20px;color:var(--muted);margin-bottom:14px}h1{font-size:clamp(23px,7vw,34px);line-height:1.06;letter-spacing:-1px;margin:0 0 10px;font-weight:800}p{margin:0}.intro{color:var(--muted);font-size:12px;line-height:1.55}.header{flex-shrink:0;padding-right:14px}.play,.result{display:flex;flex:1;min-height:0;flex-direction:column;gap:12px;margin-top:14px}.art{position:relative;flex:1;min-height:0;display:grid;place-items:center}.wheel-wrap{position:relative;width:260px;height:260px;filter:drop-shadow(0 10px 12px #0002)}.wheel{width:100%;height:100%;border:6px solid var(--paper);border-radius:50%;transition:transform 2.6s cubic-bezier(.13,.75,.14,1);display:block;box-shadow:0 0 0 2px var(--gold)}.pointer{position:absolute;left:calc(50% - 12px);top:-8px;z-index:2;border-left:12px solid transparent;border-right:12px solid transparent;border-top:27px solid var(--accent)}.hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:24%;height:24%;border-radius:50%;border:3px solid var(--gold);background:var(--accent);color:var(--on);font-size:12px;font-weight:800;cursor:pointer}.primary{border:0;background:var(--accent);color:var(--on);padding:13px 14px;min-height:46px;border-radius:12px;font-size:13px;font-weight:750;width:100%;flex-shrink:0;cursor:pointer}.secondary{border:1px solid var(--line);background:transparent;color:var(--ink);min-height:44px;border-radius:10px;font-size:12px;padding:10px;cursor:pointer}.status{font-size:10px;color:var(--muted);line-height:1.4;margin-top:12px;flex-shrink:0}.legal{font-size:9px;color:var(--muted);line-height:1.45;margin-top:8px;flex-shrink:0}.footer{flex-shrink:0}.reward-card{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid var(--line);border-radius:20px;background:var(--tint);padding:16px;gap:12px}.seal{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;border:1px solid var(--line);font-size:29px;color:var(--accent);background:var(--paper)}h2{font-size:clamp(23px,6vw,31px);line-height:1.12;letter-spacing:-.6px;margin:0}.reward-card p{font-size:12px;line-height:1.5;color:var(--muted)}.code-row{display:flex;width:100%;align-items:center;border:1px dashed var(--accent);border-radius:10px;padding:6px;background:var(--paper)}.code-row input{width:100%;min-width:0;font:bold 17px ui-monospace,monospace;background:transparent;color:var(--ink);border:0;text-align:center}.copy{min-height:44px;background:transparent;border:0;color:var(--accent);font-weight:700;cursor:pointer}.scratch-box{position:relative;width:100%;height:100%;max-height:290px;min-height:0;border-radius:20px;overflow:hidden;background:var(--tint);border:1px solid var(--line)}.scratch-prize{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:15px}.scratch-prize strong{font-size:36px}.scratch-prize span{font-size:12px;color:var(--muted)}.cover{position:absolute;inset:0;width:100%;height:100%;touch-action:none}.form{flex-shrink:0}.form label{display:block;font-size:11px;font-weight:650;margin-bottom:6px}.form select{width:100%;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:8px;font:inherit;font-size:12px}.timer-art{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px;text-align:center}.timer-icon{width:66px;height:66px;border:1px solid var(--line);border-radius:20px;display:grid;place-items:center;font-size:30px;color:var(--accent);background:var(--tint)}.timer-art h2{font-size:23px}.clock{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.unit{padding:13px 2px;border:1px solid var(--line);border-radius:12px;background:var(--tint)}.unit b{display:block;font-size:clamp(22px,7vw,34px);font-variant-numeric:tabular-nums}.unit span{display:block;font-size:8px;letter-spacing:1px;color:var(--muted);margin-top:4px}.demo-bill{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;justify-content:space-between;font-size:12px;gap:12px;width:100%;background:var(--paper)}button:disabled{opacity:.55;cursor:default}button:focus-visible,select:focus-visible{outline:3px solid #3489ce;outline-offset:2px}[hidden]{display:none!important}
+body.vault{--paper:#102a30;--ink:#fff5d5;--muted:#bed0ca;--accent:#ebc879;--on:#193a3c;--line:#3b5553;--tint:#193b3c;--gold:#ebc879}.vault .wheel-wrap:before{content:'';position:absolute;inset:-7px;border:3px dotted #eac575;border-radius:50%;pointer-events:none}.vault .header{border-bottom:1px solid var(--line);padding-bottom:12px}
+body.neon{--paper:#171633;--ink:#fff;--muted:#c5c1e0;--accent:#92ffd9;--on:#18243b;--line:#454065;--tint:#242043;--gold:#c293ff}.neon .card{background:radial-gradient(ellipse at 90% 20%,#55377980,transparent 60%),var(--paper)}.neon .wheel{box-shadow:0 0 0 4px #a781eb,0 0 25px #a781eb88}.neon .primary{box-shadow:0 0 18px #92ffd922}
+body.gradient{--paper:#e8f7f9;--ink:#103c54;--muted:#496e7a;--accent:#097b9c;--on:white;--line:#bcdee2;--tint:#d3eff0;--gold:#64c2d1}.gradient .card{background:linear-gradient(155deg,#edfdf6,#d1edf8)}
+body.arc{--paper:#1d1d29;--ink:#f9f1df;--muted:#bdb6cc;--accent:#edc379;--on:#32273e;--line:#51445d;--tint:#292534;--gold:#bd92e3}.arc .wheel{box-shadow:0 0 0 4px #ac7ce0,0 0 20px #a383e155}.arc .brand{color:#edc379}
+body.ticket{--paper:#eef7f9;--ink:#143f54;--muted:#597887;--accent:#226a84;--on:white;--line:#c7dce5;--tint:#e0eff4;--gold:#9fc4d5}.ticket .scratch-box{border-radius:10px;border:2px dashed #94bdce}.ticket .scratch-box:before,.ticket .scratch-box:after{content:'';position:absolute;top:45%;width:24px;height:24px;background:var(--paper);border-radius:50%;z-index:1;pointer-events:none}.ticket .scratch-box:before{left:-12px}.ticket .scratch-box:after{right:-12px}
+body.form{--paper:#fff8f1;--ink:#4e3826;--muted:#876e5c;--accent:#ac633d;--on:white;--line:#e7d7c5;--tint:#f9ebdc;--gold:#d6a675}
+body.fulltimer{--paper:#edf4df;--ink:#253f2b;--muted:#6d7d5e;--accent:#2e6546;--on:white;--line:#cad8b8;--tint:#e1ebd0;--gold:#b5c879}.fulltimer .card{background:radial-gradient(ellipse at top right,#d7e9a8,transparent 60%),var(--paper)}
+body.popup{--paper:#fffdf5;--ink:#183c37;--muted:#6f7f72;--accent:#176c53;--on:white;--line:#dae3d6;--tint:#f0f4e7}.popup .card{height:min(520px,100%);max-width:360px;border-radius:24px}
+body.nudge{align-items:flex-end;--paper:#113c38;--ink:#f5f9ed;--muted:#bad0c3;--accent:#c9e5a0;--on:#183c37;--line:#3e6255;--tint:#214d44}.nudge .card{height:min(310px,100%);max-width:440px;border-radius:20px}.nudge .brand,.nudge .pill{display:none}.nudge h1{font-size:23px;padding-right:25px}.nudge .intro{font-size:11px}.nudge .timer-icon,.nudge .timer-art h2,.nudge .demo-bill{display:none}.nudge .timer-art{gap:6px}.nudge .unit{padding:8px 2px}.nudge .unit b{font-size:24px}.nudge .play{gap:8px;margin-top:10px}.nudge .status{margin-top:7px}.nudge .legal{font-size:8px;margin-top:4px}
+@media(max-height:650px){.card{padding:15px;border-radius:20px}.brand{margin-bottom:8px;font-size:9px}.pill{margin-bottom:8px;padding:3px 7px}h1{font-size:25px}.intro{font-size:11px}.play,.result{gap:9px;margin-top:10px}.legal{font-size:8px}.status{margin-top:7px;font-size:9px}.reward-card{gap:8px;padding:12px}.seal{width:38px;height:38px;font-size:21px}.timer-art{gap:10px}.timer-icon{width:45px;height:45px;font-size:24px}.unit{padding:10px 2px}}
+@media(orientation:landscape) and (max-height:500px){.card{max-width:740px;padding:13px 18px}.brand{margin-bottom:6px}.pill{display:none}.header{width:46%;padding-right:0}h1{font-size:23px}.intro{font-size:11px}.play,.result{position:absolute;left:52%;right:16px;top:16px;bottom:16px;margin:0}.footer{width:46%;margin-top:auto;padding-top:8px}.form label{font-size:10px}.form select{min-height:38px}.play{gap:7px}.timer-icon,.timer-art h2{display:none}.unit{padding:8px 0}.unit b{font-size:25px}.primary{min-height:44px;padding:10px}.reward-card{padding:10px;gap:6px}.reward-card h2{font-size:22px}.seal{width:30px;height:30px;font-size:17px}.popup .card{max-width:600px;height:100%}.nudge .card{max-width:650px;height:100%}.nudge .header,.nudge .footer{width:43%}.nudge .play,.nudge .result{left:47%}.nudge .timer-art{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.wheel{transition:none}}
+</style></head>
+<body class="neon"><main id="card" class="card"><button id="close" class="close" aria-label="Close campaign">×</button><header class="header"><div class="brand">APPICE / BANKING STUDIO</div><span class="pill">DEMO WELCOME BENEFIT</span><h1>Small steps. Bright rewards.</h1><p class="intro">Explore a sample perk after your first bill payment.</p></header><section id="play" class="play"><div id="art" class="art"><div id="wheel-wrap" class="wheel-wrap"><div class="pointer" aria-hidden="true"></div><canvas id="wheel" class="wheel" width="720" height="720" aria-label="Four sample welcome benefits"></canvas><button id="hub" class="hub" aria-label="Spin reward wheel">SPIN</button></div></div><button id="start" class="primary">Reveal my demo perk ↗</button></section><section id="result" class="result" hidden><div class="reward-card"><div class="seal" aria-hidden="true">✓</div><span class="label">SAMPLE BENEFIT REVEALED</span><h2 id="reward-title"></h2><p id="reward-note"></p><div class="code-row"><input id="coupon" readonly aria-label="Demo reference code"><button id="copy" class="copy">Copy</button></div></div><div id="form-result" hidden></div><button id="done" class="primary">Done</button></section><footer class="footer"><p id="status" class="status" role="status" aria-live="polite">Try the interaction. Sample benefits are not redeemable.</p><p class="legal">Demo only. No real reward or banking action. Offer conditions require bank approval.</p></footer></main>
+<script id="config" type="application/json">{
+  "id": "04-neon-carousel",
+  "campaign_id": "{{CAMP_ID}}",
+  "kind": "wheel",
+  "destination": "",
+  "dark": true,
+  "formAfter": false,
+  "rewards": [
+    {
+      "id": "bill25",
+      "wheel": "\u20b925|CASHBACK",
+      "label": "\u20b925 first-bill cashback",
+      "short": "\u20b925",
+      "note": "Sample condition: first eligible bill payment of \u20b9100 or more. No cashback is issued in this demo.",
+      "code": "DEMO-BILL25"
+    },
+    {
+      "id": "atm",
+      "wheel": "ATM|PERK",
+      "label": "One extra ATM withdrawal",
+      "short": "ATM perk",
+      "note": "Illustrative fee-waiver benefit only. Bank approval and eligibility are required.",
+      "code": "DEMO-ATM"
+    },
+    {
+      "id": "badge",
+      "wheel": "SAVER|BADGE",
+      "label": "Savings Starter badge",
+      "short": "Saver badge",
+      "note": "A cosmetic demo badge for exploring a savings goal. No financial value.",
+      "code": "DEMO-SAVER"
+    },
+    {
+      "id": "theme",
+      "wheel": "CARD|THEME",
+      "label": "A fresh card theme",
+      "short": "Card theme",
+      "note": "A sample cosmetic card design unlock. No physical card or account change.",
+      "code": "DEMO-THEME"
+    }
+  ],
+  "colors": [
+    "#f3d18f",
+    "#a2e2cf",
+    "#b5c8ff",
+    "#d5b3f3"
+  ],
+  "cover": "#1a795e",
+  "demo_seconds": 900,
+  "expires_at": ""
+}</script>
+<script>
+(function(){'use strict';
+const c=JSON.parse(document.getElementById('config').textContent),$=id=>document.getElementById(id);
+let started=false,revealed=false,closed=false,spinTimer=null,tickTimer=null,chosen=null,report=[],lastScratch=0,down=false,previous=null;
+const uuid=()=>window.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+const runID=uuid(),startTime=Date.now();
+function status(s){$('status').textContent=s;}
+function track(event,attributes){const payload={event,attributes:Object.assign({event_id:uuid(),campaign_id:c.campaign_id,quest_id:c.id,cohort:'demo_banking',demo:true,run_id:runID},attributes||{})};report.push(payload);if(window.AppICEWebBridge&&typeof AppICEWebBridge.trackEvent==='function'){try{AppICEWebBridge.trackEvent(JSON.stringify(payload));}catch(e){console.warn('Tracking unavailable',e);}}}
+function close(){if(closed)return;track('BANKING_DEMO_CLOSED',{status:revealed?'complete':'in_progress'});try{if(window.AppICEWebBridge&&typeof AppICEWebBridge.onInAppDismiss==='function')AppICEWebBridge.onInAppDismiss(JSON.stringify({camp_id:c.campaign_id}));else{$('card').hidden=true;document.body.textContent='Preview closed. Reload to try again.';}closed=true;clearTimeout(spinTimer);clearInterval(tickTimer);}catch(e){status('Unable to close. Please retry.');}}
+$('close').addEventListener('click',close);
+function goal(){return $('goal')?$('goal').value:'none';}
+function reveal(){if(revealed||closed)return;revealed=true;down=false;$('play').hidden=true;$('result').hidden=false;$('reward-title').textContent=chosen.label;$('reward-note').textContent=chosen.note;$('coupon').value=chosen.code;$('form-result').hidden=!c.formAfter;track('OFFER_REVEALED',{status:'complete',reward_id:chosen.id,goal_type:goal(),time_to_complete:Math.max(0,Date.now()-startTime)});status('Sample offer revealed. No real reward was issued.');$('done').focus({preventScroll:true});}
+$('copy').addEventListener('click',async()=>{if(!revealed||closed)return;let ok=false;try{if(navigator.clipboard&&isSecureContext){await navigator.clipboard.writeText(chosen.code);ok=true;}}catch(e){}if(!ok){$('coupon').focus();$('coupon').select();$('coupon').setSelectionRange(0,chosen.code.length);try{ok=document.execCommand('copy');}catch(e){}}if(ok){track('DEMO_CODE_COPIED',{reward_id:chosen.id});status('Demo code copied. It is not redeemable.');}else status('Select the code and choose Copy.');});
+$('done').addEventListener('click',()=>{if(!revealed||closed)return;track('DEMO_OFFER_CONTINUE',{reward_id:chosen.id,goal_type:goal()});if(c.destination){const payload={camp_id:c.campaign_id,action:{bid:c.id+'-continue',abt:'View offer',act:'dl',acu:c.destination,acc:JSON.stringify({demo:true,reward_id:chosen.id})}};if(window.AppICEWebBridge&&typeof AppICEWebBridge.handleInAppCTACallback==='function'){try{AppICEWebBridge.handleInAppCTACallback(JSON.stringify(payload));}catch(e){status('Unable to open the configured app screen.');}}else status('Browser preview. Configured app destination: '+c.destination);}else close();});
+if(c.kind==='wheel'){
+ const canvas=$('wheel'),ctx=canvas.getContext('2d'),n=c.rewards.length;
+ c.rewards.forEach((r,i)=>{const start=-Math.PI/2+i*2*Math.PI/n,mid=start+Math.PI/n;ctx.beginPath();ctx.moveTo(360,360);ctx.arc(360,360,348,start,start+2*Math.PI/n);ctx.closePath();ctx.fillStyle=c.colors[i%c.colors.length];ctx.fill();ctx.lineWidth=6;ctx.strokeStyle=c.dark?'#262d3b':'#fffdf7';ctx.stroke();ctx.save();ctx.translate(360+Math.cos(mid)*218,360+Math.sin(mid)*218);ctx.rotate(mid+Math.PI/2);ctx.fillStyle='#173d3b';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='bold 30px Arial';r.wheel.split('|').forEach((line,j,lines)=>ctx.fillText(line,0,(j-(lines.length-1)/2)*36));ctx.restore();});
+ const fit=()=>{if(revealed||closed)return;const a=$('art');const size=Math.floor(Math.min(a.clientWidth-24,a.clientHeight-24,320));if(size>0){$('wheel-wrap').style.width=size+'px';$('wheel-wrap').style.height=size+'px';}};
+ if(window.ResizeObserver)new ResizeObserver(fit).observe($('art'));window.addEventListener('resize',fit);requestAnimationFrame(fit);
+ function spin(){if(started||closed)return;started=true;$('start').disabled=true;$('hub').disabled=true;const i=Math.floor(Math.random()*n);chosen=c.rewards[i];track('GAME_STARTED',{game_type:'spin_wheel',status:'in_progress',goal_type:goal()});canvas.style.transform='rotate('+(1800+(360-(i+.5)*360/n)%360)+'deg)';status('Revealing your sample welcome perk…');spinTimer=setTimeout(reveal,matchMedia('(prefers-reduced-motion:reduce)').matches?30:2700);}
+ $('start').addEventListener('click',spin);$('hub').addEventListener('click',spin);
+}else if(c.kind==='scratch'){
+ chosen=c.rewards[0];$('scratch-reward').textContent=chosen.short;const canvas=$('cover'),ctx=canvas.getContext('2d');ctx.fillStyle=c.cover;ctx.fillRect(0,0,600,440);ctx.strokeStyle='rgba(255,255,255,.25)';ctx.lineWidth=3;for(let x=35;x<600;x+=95)for(let y=35;y<440;y+=95){ctx.strokeRect(x,y,44,36);ctx.beginPath();ctx.moveTo(x+22,y);ctx.lineTo(x+22,y+36);ctx.moveTo(x,y+12);ctx.lineTo(x+44,y+12);ctx.stroke();}ctx.fillStyle='#fff';ctx.textAlign='center';ctx.font='bold 58px Arial';ctx.fillText('₹',300,185);ctx.font='bold 30px Arial';ctx.fillText('SCRATCH TO REVEAL',300,260);ctx.font='20px Arial';ctx.fillText('Your welcome benefit',300,302);
+ function begin(){if(started)return;started=true;track('GAME_STARTED',{game_type:'scratch_card',status:'in_progress'});}
+ const point=e=>{const rect=canvas.getBoundingClientRect(),p=e.touches?e.touches[0]:e;return{x:(p.clientX-rect.left)*600/rect.width,y:(p.clientY-rect.top)*440/rect.height};};
+ function erase(e){if(!down||revealed||closed)return;e.preventDefault();const p=point(e);ctx.globalCompositeOperation='destination-out';ctx.lineWidth=68;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(previous.x,previous.y);ctx.lineTo(p.x,p.y);ctx.stroke();ctx.beginPath();ctx.arc(p.x,p.y,34,0,Math.PI*2);ctx.fill();previous=p;if(Date.now()-lastScratch>80){lastScratch=Date.now();const pixels=ctx.getImageData(0,0,600,440).data;let clear=0,total=0;for(let y=6;y<440;y+=12)for(let x=6;x<600;x+=12){total++;if(pixels[(y*600+x)*4+3]<50)clear++;}if(clear/total>=.4)reveal();}}
+ function start(e){if(revealed||closed)return;begin();down=true;previous=point(e);if(e.pointerId!==undefined&&canvas.setPointerCapture)canvas.setPointerCapture(e.pointerId);erase(e);}
+ const end=()=>{down=false;previous=null;};if(window.PointerEvent){canvas.addEventListener('pointerdown',start);canvas.addEventListener('pointermove',erase);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);}else{canvas.addEventListener('touchstart',start,{passive:false});canvas.addEventListener('touchmove',erase,{passive:false});canvas.addEventListener('touchend',end);canvas.addEventListener('touchcancel',end);canvas.addEventListener('mousedown',start);canvas.addEventListener('mousemove',erase);window.addEventListener('mouseup',end);}
+ $('start').addEventListener('click',()=>{begin();reveal();});
+}else{
+ const expiry=c.expires_at?Date.parse(c.expires_at):Date.now()+c.demo_seconds*1000;
+ function tick(){const remaining=Number.isFinite(expiry)?Math.max(0,Math.ceil((expiry-Date.now())/1000)):0;const values=[Math.floor(remaining/86400),Math.floor(remaining/3600)%24,Math.floor(remaining/60)%60,remaining%60];['days','hours','minutes','seconds'].forEach((id,i)=>$(id).textContent=String(values[i]).padStart(2,'0'));if(remaining===0){$('start').disabled=true;$('start').textContent='Demo reminder ended';status('Demo countdown ended. No payment or penalty has occurred.');clearInterval(tickTimer);}}
+ $('start').addEventListener('click',()=>{if(closed||revealed)return;chosen=c.rewards[0];track('BILL_REMINDER_OPENED',{biller_cat:'electricity',amount:499,status:'in_progress'});reveal();});tick();tickTimer=setInterval(tick,1000);
+}
+window.BankingDemo={getState:()=>({started,revealed,closed,chosen,events:report})};
+})();
+</script></body></html>
