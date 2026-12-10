@@ -10,11 +10,38 @@
 @media(max-height:680px){.header{padding:13px 16px 9px}h1{font-size:23px;margin-top:7px}.score{padding:12px 15px}.points{font-size:32px}.score-middle{margin:6px 0}.tabs{padding-top:8px}.tab{min-height:36px}.body{padding-top:9px}.page{gap:8px}.challenge{padding:12px;gap:6px}.challenge h2{font-size:18px}.stat{padding:8px}.stat strong{font-size:18px}.mission{padding:10px;gap:8px}.footer{padding-bottom:8px}.status{font-size:9px;min-height:25px}.badge b{font-size:21px}.badge{gap:4px}}
 @media(max-height:600px){.header .subtitle{display:none}.challenge>p:not(#quest-count){display:none}.stats{display:none}.challenge{padding:10px;gap:6px}.challenge h2{font-size:18px}.body{padding-top:8px}}
 @media(orientation:landscape) and (max-height:500px){.card{max-width:800px;position:relative;padding-left:45%}.header,.score,.tabs,.footer{position:absolute;left:0;width:43%}.header{top:0;padding:13px}.header .close{left:10px;right:auto;top:auto;bottom:-32px}.score{top:91px;left:12px;margin:0;width:calc(43% - 24px);padding:10px}.tabs{top:226px;padding:0 10px;gap:0}.tab{font-size:10px;min-height:36px}.footer{bottom:0;padding:7px 13px}.body{padding:14px 14px 10px 0}.header .subtitle{font-size:9px}.board-row{padding:4px 8px;font-size:11px}.board-row .avatar{height:20px;width:20px}.status{font-size:8px;min-height:22px}.fine{font-size:7px}.reset{min-height:24px;font-size:8px}.score .next-level{font-size:8px}.score-middle{margin:5px 0}.points{font-size:29px}.challenge h2{font-size:19px}}
+
+.overlay{position:fixed;inset:0;z-index:20;background:#12372c77;display:flex;align-items:center;justify-content:center;padding:16px;padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(16px,env(safe-area-inset-bottom));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}.dialog{width:100%;max-width:400px;max-height:100%;padding:24px;background:#f9fbf4;border:1px solid #d5e3cd;border-radius:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 20px 80px #08281d40;overflow:hidden}.dialog h2{font-size:26px;letter-spacing:-.7px;line-height:1.12;margin:0}.dialog p{font-size:12px;line-height:1.6;color:#63775c;margin:0}.dialog .dialog-hero{font-size:40px;color:#1a654a;font-weight:850;line-height:1.15}.dialog .secondary{border:1px solid #d8e2cf;border-radius:10px;background:transparent;color:#2e5f42;min-height:42px;font:inherit;font-size:12px;cursor:pointer}.dialog fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}.dialog legend{font-size:12px;font-weight:750;margin-bottom:10px}.dialog label{display:flex;align-items:center;gap:8px;border:1px solid #dfe7d6;border-radius:10px;padding:10px;font-size:12px;min-height:42px}.dialog [role=status]{color:#9b5b25;font-size:11px;min-height:16px}.dialog .actions{display:flex;flex-direction:column;gap:8px}.dialog .dialog-stat{display:flex;justify-content:space-between;padding:12px;background:#eaf0df;border-radius:12px;font-size:13px}.dialog .note{font-size:9px}.dialog .primary{min-height:44px}.dialog input{accent-color:#1a654a}
+@media(max-height:620px){.dialog{padding:16px;gap:9px}.dialog h2{font-size:22px}.dialog p{font-size:11px;line-height:1.4}.dialog .dialog-hero{font-size:29px}.dialog label{padding:7px;min-height:38px}.dialog .dialog-stat{padding:9px}}
+@media(orientation:landscape) and (max-height:500px){.dialog{max-width:680px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}.dialog .actions{grid-column:2;grid-row:1 / 7;justify-content:center}.dialog h2,.dialog p,.dialog .dialog-hero,.dialog .dialog-stat,.dialog fieldset{grid-column:1}.dialog fieldset{gap:5px}.dialog legend{margin-bottom:5px}.dialog label{min-height:32px;padding:5px}.dialog [role=status]{grid-column:1}.dialog .note{font-size:8px}}
+
+/* Collapsed HTML launcher. Native app touch-through requires native support. */
+body.collapsed{padding:0;pointer-events:none}
+body.collapsed>.card,body.collapsed>#overlay{display:none!important}
+.launcher{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right));bottom:calc(72px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;pointer-events:auto}
+.launcher[hidden]{display:none!important}
+.launcher-label{position:relative;border:1px solid #cfddf6;border-radius:14px;background:#ffffff;color:#16457e;padding:11px 14px;box-shadow:0 6px 24px #102e5d20;font-family:inherit;text-align:left;cursor:pointer;min-height:48px}
+.launcher-label strong{display:block;font-size:12px;line-height:1.3}.launcher-label span{display:block;font-size:10px;color:#61789b;margin-top:3px}
+.launcher-circle{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:70px;height:70px;border:4px solid white;border-radius:50%;background:linear-gradient(145deg,#448bff,#174fae);color:white;box-shadow:0 5px 22px #184da84d;font:800 10px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;cursor:pointer;animation:launcher-zoom 2.8s ease-in-out infinite;transform-origin:center}
+.launcher-circle:before{content:'';position:absolute;inset:-9px;border:2px solid #5ca0f866;border-radius:50%;animation:launcher-ring 2.8s ease-out infinite;pointer-events:none}
+.launcher-circle svg{width:27px;height:27px;margin-bottom:2px;fill:#fff1b9;flex-shrink:0}
+.launcher-dismiss{position:absolute;top:-15px;right:-5px;z-index:2;border:1px solid #cdd9ee;background:#fff;color:#4c6383;width:26px;height:26px;border-radius:50%;font:18px -apple-system,sans-serif;cursor:pointer;display:grid;place-items:center}
+body:not(.collapsed){background:rgba(15,34,57,.25)}
+@keyframes launcher-zoom{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+@keyframes launcher-ring{0%{opacity:.7;transform:scale(.95)}80%,100%{opacity:0;transform:scale(1.2)}}
+@media(max-width:350px){.launcher{gap:9px;right:14px}.launcher-circle{width:64px;height:64px}.launcher-label{padding:9px 11px}.launcher-label strong{font-size:11px}}
+@media(orientation:landscape) and (max-height:500px){.launcher{bottom:calc(18px + env(safe-area-inset-bottom));right:max(18px,env(safe-area-inset-right))}.launcher-circle{width:60px;height:60px}}
+@media(prefers-reduced-motion:reduce){.launcher-circle,.launcher-circle:before{animation:none}}
 </style>
 </head>
-<body>
-<main class="card">
-<header class="header"><div class="eyebrow">BANKING / GROW TOGETHER</div><button id="close" class="close" aria-label="Save and close">×</button><h1>Your everyday wins.</h1><p class="subtitle">Demo activities → points → levels → leaderboard.</p></header>
+<body class="collapsed">
+<aside id="launcher" class="launcher" aria-label="Banking rewards launcher">
+<button id="launcher-dismiss" class="launcher-dismiss" aria-label="Dismiss rewards launcher">×</button>
+<button id="launcher-label" class="launcher-label" aria-label="Open points and banking challenges"><strong>Tap to earn points</strong><span id="launcher-caption">Activities · badges · leaderboard</span></button>
+<button id="launcher-open" class="launcher-circle" aria-label="Open banking gamification" aria-expanded="false" aria-controls="journey-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 1.8 3.1 6.3 7 .9-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-.9z"/></svg><span>EARN</span></button>
+</aside>
+<main id="journey-card" class="card" inert>
+<header class="header"><div class="eyebrow">BANKING / GROW TOGETHER</div><button id="close" class="close" aria-label="Minimize journey">−</button><h1>Your everyday wins.</h1><p class="subtitle">Demo activities → points → levels → leaderboard.</p></header>
 <section class="score" aria-label="Your progress"><div class="score-top"><span id="level">STARTER</span><span>30-DAY DEMO</span></div><div class="score-middle"><div class="points"><span id="points">0</span><small>points</small></div><div class="rank">#<span id="rank">6</span><small>of 6 sample savers</small></div></div><progress id="level-progress" max="100" value="0" aria-label="Progress to next level"></progress><p id="next-level" class="next-level"></p></section>
 <nav class="tabs" role="tablist" aria-label="Journey sections"><button class="tab" id="tab-home" role="tab" aria-controls="home" aria-selected="true" data-page="home">Overview</button><button class="tab" id="tab-activities" role="tab" aria-controls="activities" aria-selected="false" data-page="activities">Activities</button><button class="tab" id="tab-leaderboard" role="tab" aria-controls="leaderboard" aria-selected="false" data-page="leaderboard">Leaderboard</button><button class="tab" id="tab-badges" role="tab" aria-controls="badges" aria-selected="false" data-page="badges">Badges</button></nav>
 <div class="body">
@@ -25,6 +52,7 @@
 </div>
 <footer class="footer"><p id="status" class="status" role="status" aria-live="polite">Start with an activity. Your sample rank updates as you earn points.</p><div class="fine"><span id="storage">Simulated actions · sample rankings · local demo progress.</span><button id="reset" class="reset">Reset demo</button></div></footer>
 </main>
+<div id="overlay" class="overlay" hidden><section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"></section></div>
 <script>
 (function(){
 'use strict';
@@ -41,8 +69,8 @@ const missions=[
  {id:'visit',icon:'☀',title:'Return on distinct days',note:'Each tap simulates the next visit day · max 3',points:5,max:3,event:'DEMO_VISIT_DAY',attrs:{}},
  {id:'learn',icon:'?',title:'Learn UPI safety',note:'Demo completed safety lesson · once',points:50,max:1,event:'EDU_LESSON_COMPLETE',attrs:{lesson_id:'upi_safety_demo'}}
 ];
-let counts={};let page='home',missionPage=0,closed=false;
-try{const saved=JSON.parse(localStorage.getItem(key)||'{}');missions.forEach(m=>{counts[m.id]=Number.isInteger(saved[m.id])&&saved[m.id]>=0&&saved[m.id]<=m.max?saved[m.id]:0;});}catch(e){missions.forEach(m=>counts[m.id]=0);}
+let counts={};let page='home',missionPage=0,closed=false;let dialogFocus=null;
+try{const saved=JSON.parse(localStorage.getItem(key)||'{}');missions.forEach(m=>{counts[m.id]=Number.isInteger(saved[m.id])&&saved[m.id]>=0&&saved[m.id]<=m.max?saved[m.id]:0;});counts._started=saved._started===true||missions.some(m=>counts[m.id]>0);counts._claimed=saved._claimed===true&&missions.every(m=>counts[m.id]===m.max);}catch(e){missions.forEach(m=>counts[m.id]=0);}
 const uuid=()=>window.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 function save(){try{localStorage.setItem(key,JSON.stringify(counts));$('storage').textContent='Demo only · progress saved on this device.';}catch(e){$('storage').textContent='Demo only · storage unavailable; progress may reset.';}}
 function distinct(){return missions.filter(m=>counts[m.id]>0).length;}
@@ -53,13 +81,60 @@ function rank(){return board().findIndex(row=>row.id==='you')+1;}
 function track(event,attrs){const payload={event,attributes:Object.assign({event_id:uuid(),campaign_id:config.campaign_id,quest_id:config.quest_id,cohort:'demo_ntb',demo:true},attrs||{})};if(window.AppICEWebBridge&&typeof AppICEWebBridge.trackEvent==='function'){try{AppICEWebBridge.trackEvent(JSON.stringify(payload));}catch(e){console.warn('Demo tracking unavailable',e);}}else console.log('Local demo event',payload);}
 function status(s){$('status').textContent=s;}
 function openPage(name){page=name;render();}
+function finished(){return missions.every(m=>counts[m.id]===m.max);}
+function hideDialog(){ $('overlay').hidden=true;document.querySelector('.card').inert=false;if(dialogFocus&&document.contains(dialogFocus)&&!dialogFocus.disabled)dialogFocus.focus({preventScroll:true});else $('explore').focus({preventScroll:true}); }
+function dialog(title,content,actions){
+ dialogFocus=document.activeElement;
+ const host=$('dialog');host.replaceChildren();const h=document.createElement('h2');h.id='dialog-title';h.textContent=title;host.append(h);
+ content.forEach(item=>{const el=document.createElement(item.tag||'p');if(item.className)el.className=item.className;el.textContent=item.text;host.append(el);});
+ const buttons=document.createElement('div');buttons.className='actions';actions.forEach((a,i)=>{const b=document.createElement('button');b.className=i===0?'primary':'secondary';b.textContent=a.label;b.id='dialog-action-'+i;b.addEventListener('click',a.run);buttons.append(b);});host.append(buttons);$('overlay').hidden=false;document.querySelector('.card').inert=true;host.focus({preventScroll:true});
+}
+function startJourney(){
+ dialog('Your 30-day growth journey',[
+ {text:'Complete 12 capped demo actions across 7 activity types. Each action is confirmed on its own screen before points are added.'},
+ {text:'Starter → Explorer (100) → Builder (250) → Champion (500). Try 4 different activities for a one-time +75 bonus.'},
+ {text:'Finish every activity to unlock the Banking Champion certificate. Sample peers make the leaderboard interactive; they are not real customers.',className:'note'}
+ ],[{label:'Start my demo journey →',run:()=>{if(!counts._started){counts._started=true;save();track('DEMO_JOURNEY_START',{status:'in_progress'});}hideDialog();openPage('activities');status('Start with KYC. Banking activities unlock after demo verification.');}},{label:'Not now',run:hideDialog}]);
+}
+function nextActivity(){const m=missions.find(m=>counts[m.id]<m.max);if(m){missionPage=Math.floor(missions.indexOf(m)/2);hideDialog();openPage('activities');activity(m);}else completion();}
+function completion(){
+ const claimed=counts._claimed===true;
+ dialog(claimed?'Banking Champion unlocked!':'You completed the journey!',[
+ {text:points()+' points · Champion · Rank #'+rank(),className:'dialog-hero'},
+ {text:'12 / 12 actions completed. Four badges earned. Your points and one-time Explorer bonus have been counted once.'},
+ {text:'KYC 100 · transfers 75 · bill 75 · savings 80 · security 75 · visits 15 · learning 50 · bonus 75 = 545 points.',className:'note'},
+ {text:claimed?'Your cosmetic demo certificate is saved. No financial reward has been issued.':'Claim your cosmetic demo certificate to finish the journey.',className:'note'}
+ ],[{label:claimed?'See my final leaderboard →':'Claim demo certificate',run:()=>{if(!counts._claimed){counts._claimed=true;save();track('DEMO_CERTIFICATE_CLAIMED',{status:'complete',xp_total:points(),rank:rank()});render();completion();}else{hideDialog();openPage('leaderboard');status('Champion certificate claimed. Final demo rank #'+rank()+'.');}}},{label:claimed?'See what comes next':'Review activities',run:()=>{if(claimed)nextChallenge();else{hideDialog();openPage('activities');}}}]);
+}
+function nextChallenge(){dialog('Next: keep your savings habit',[
+ {text:'Preview · Savings week 3',className:'dialog-hero'},
+ {text:'A future cycle can reward another verified weekly contribution and update your cohort leaderboard. This preview does not award points or reset the completed journey.'},
+ {text:'Live cycles, verified transactions, rewards and rankings must come from your bank backend. Reopen this demo anytime to see your saved results.',className:'note'}
+ ],[{label:'Back to my progress',run:()=>{hideDialog();openPage('home');}},{label:'View leaderboard',run:()=>{hideDialog();openPage('leaderboard');}}]);}
+function activity(m){
+ if(closed||counts[m.id]>=m.max)return;
+ if(!counts._started){startJourney();return;}
+ if(['upi','bill','savings','security'].includes(m.id)&&counts.kyc===0){dialog('Finish KYC first',[{text:'Verify your identity in this demo before trying transfers, bills, savings or account security.'}],[{label:'Open KYC demo',run:()=>activity(missions[0])},{label:'Back',run:hideDialog}]);return;}
+ const descriptions={kyc:'Simulate the bank confirming KYC as verified. No identity document is collected.',upi:'Simulate distinct successful transfer '+(counts.upi+1)+' of 3, for ₹100. This does not move money.',bill:'Simulate your first successful electricity bill payment of ₹100. No account is debited.',savings:'Simulate week '+(counts.savings+1)+' of 2: contribute ₹250 toward your emergency fund. No deposit is made.',security:'Simulate enabling two-factor authentication. Device and account settings stay unchanged.',visit:'Advance to distinct demo visit day '+(counts.visit+1)+' of 3. This simulates a return on a later day, not another visit today.',learn:'Answer one safety question correctly to complete this demo lesson.'};
+ dialog(m.title,[{text:'+'+m.points+' points',className:'dialog-hero'},{text:descriptions[m.id]},{text:'Demo only. In production, confirmed app/server outcomes determine eligibility and points.',className:'note'}],[{label:m.id==='learn'?'Check answer':'Confirm demo success',run:()=>{
+ if(m.id==='learn'){const selected=$('dialog').querySelector('input[name=safety]:checked');if(!selected){$('answer-status').textContent='Select an answer first.';return;}if(selected.value!=='never'){$('answer-status').textContent='Try again. Receiving a payment does not require your UPI PIN.';track('DEMO_QUIZ_ATTEMPT',{lesson_id:'upi_safety_demo',score:0});return;}}
+ complete(m);
+ }},{label:'Cancel · no points',run:hideDialog}]);
+ if(m.id==='learn'){
+ const field=document.createElement('fieldset'),legend=document.createElement('legend');legend.textContent='When should you share your UPI PIN?';field.append(legend);
+ [['caller','When a caller offers cashback'],['receive','To receive money'],['never','Never share it with anyone']].forEach(([value,text])=>{const label=document.createElement('label'),input=document.createElement('input');input.type='radio';input.name='safety';input.value=value;label.append(input,document.createTextNode(text));field.append(label);});const msg=document.createElement('p');msg.id='answer-status';msg.setAttribute('role','status');$('dialog').insertBefore(field,$('dialog').querySelector('.actions'));$('dialog').insertBefore(msg,$('dialog').querySelector('.actions'));
+ }
+}
+$('dialog').addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();hideDialog();}if(event.key==='Tab'){const items=Array.from($('dialog').querySelectorAll('button,input')).filter(e=>!e.disabled);if(!items.length)return;const first=items[0],last=items[items.length-1];if(event.shiftKey&&(document.activeElement===first||document.activeElement===$('dialog'))){event.preventDefault();last.focus();}else if(!event.shiftKey&&(document.activeElement===last||document.activeElement===$('dialog'))){event.preventDefault();first.focus();}}});
+
 function render(){
  const xp=points(),levels=[{name:'Starter',min:0},{name:'Explorer',min:100},{name:'Builder',min:250},{name:'Champion',min:500}];
  let level=levels[0],next=levels[1];levels.forEach((l,i)=>{if(xp>=l.min){level=l;next=levels[i+1];}});
  $('points').textContent=xp;$('rank').textContent=rank();$('level').textContent=level.name.toUpperCase();$('level-progress').max=next?next.min-level.min:1;$('level-progress').value=next?xp-level.min:1;$('next-level').textContent=next?(next.min-xp)+' points to '+next.name:'Champion level reached. Keep building useful habits.';
- $('quest-progress').value=Math.min(4,distinct());$('quest-count').textContent=Math.min(4,distinct())+' of 4 activity types completed'+(distinct()>=4?' · +75 bonus unlocked':'');$('activity-total').textContent=total();$('days').textContent=counts.visit+' / 3';
+ $('quest-progress').max=12;$('quest-progress').value=total();$('quest-count').textContent=total()+' / 12 actions · '+(distinct()>=4?'+75 bonus earned':distinct()+' / 4 types to bonus');
+ const challenge=document.querySelector('.challenge');challenge.querySelector('.section-label').textContent=finished()?'JOURNEY COMPLETE · 545 POINTS':'12 ACTIONS · 7 ACTIVITY TYPES';challenge.querySelector('h2').textContent=finished()?(counts._claimed?'Your Champion certificate is ready.':'Claim your Champion certificate.'):'Build your banking habits.';challenge.querySelector('p:not(#quest-count)').textContent='KYC → useful activities → points → badges → leaderboard → completion.';$('explore').textContent=finished()?'View my completion →':counts._started?'Continue my journey →':'Start my journey →';$('activity-total').textContent=total();$('days').textContent=counts.visit+' / 3';
  ['home','activities','leaderboard','badges'].forEach(id=>{$(id).hidden=page!==id;$('tab-'+id).setAttribute('aria-selected',String(page===id));});
- const host=$('missions');host.replaceChildren();missions.slice(missionPage*2,missionPage*2+2).forEach(m=>{const row=document.createElement('div');row.className='mission';const icon=document.createElement('span');icon.className='mission-icon';icon.textContent=m.icon;icon.setAttribute('aria-hidden','true');const text=document.createElement('div');text.className='mission-text';const h=document.createElement('h3');h.textContent=m.title;const p=document.createElement('p');p.textContent=m.note+' · '+counts[m.id]+'/'+m.max;text.append(h,p);const button=document.createElement('button');button.dataset.mission=m.id;button.disabled=counts[m.id]>=m.max;button.textContent=button.disabled?'Done':'+'+m.points;button.setAttribute('aria-label',button.disabled?m.title+' completed':'Simulate '+m.title+', earn '+m.points+' points');button.addEventListener('click',()=>complete(m));row.append(icon,text,button);host.append(row);});
+ const host=$('missions');host.replaceChildren();missions.slice(missionPage*2,missionPage*2+2).forEach(m=>{const row=document.createElement('div');row.className='mission';const icon=document.createElement('span');icon.className='mission-icon';icon.textContent=m.icon;icon.setAttribute('aria-hidden','true');const text=document.createElement('div');text.className='mission-text';const h=document.createElement('h3');h.textContent=m.title;const p=document.createElement('p');p.textContent=m.note+' · '+counts[m.id]+'/'+m.max;text.append(h,p);const button=document.createElement('button');button.dataset.mission=m.id;button.disabled=counts[m.id]>=m.max;button.textContent=button.disabled?'Done':'+'+m.points;button.setAttribute('aria-label',button.disabled?m.title+' completed':'Simulate '+m.title+', earn '+m.points+' points');button.addEventListener('click',()=>activity(m));row.append(icon,text,button);host.append(row);});
  $('prev').disabled=missionPage===0;$('next').disabled=missionPage===Math.ceil(missions.length/2)-1;$('page-count').textContent=(missionPage+1)+' / '+Math.ceil(missions.length/2);
  $('board').replaceChildren();board().forEach((r,i)=>{const row=document.createElement('div');row.className='board-row'+(r.id==='you'?' you':'');const pos=document.createElement('span');pos.className='position';pos.textContent=String(i+1).padStart(2,'0');const avatar=document.createElement('span');avatar.className='avatar';avatar.textContent=r.name[0];const name=document.createElement('span');name.className='name';name.textContent=r.name;const score=document.createElement('strong');score.textContent=r.score+' pts';row.append(pos,avatar,name,score);$('board').append(row);});
  const badges=[{icon:'✓',title:'Welcome Ready',note:'Complete demo KYC',done:counts.kyc===1},{icon:'↗',title:'Transfer Explorer',note:'3 distinct demo transfers',done:counts.upi===3},{icon:'☀',title:'Habit Builder',note:'Visit on 3 demo days',done:counts.visit===3},{icon:'★',title:'All-round Explorer',note:'Try 4 activity types',done:distinct()>=4}];
@@ -73,14 +148,34 @@ function complete(m){
  if(m.id==='visit')attrs.demo_day=counts.visit;
  track(m.event,attrs);track('DEMO_POINTS_EARNED',{step_id:m.id,points_earned:m.points,xp_total:points()});
  if(oldDistinct<4&&distinct()>=4)track('DEMO_CHALLENGE_COMPLETE',{status:'complete',points_earned:75,xp_total:points()});
+ if(finished())track('DEMO_JOURNEY_COMPLETE',{status:'complete',xp_total:points(),rank:rank()});
  render();const newRank=rank();status('Demo +'+(points()-before)+' points.'+(oldRank!==newRank?' Rank #'+oldRank+' → #'+newRank+'.':' Rank #'+newRank+'.')+(oldDistinct<4&&distinct()>=4?' Includes your +75 Explorer bonus!':''));
+ const detail=[{text:'+'+(points()-before)+' points',className:'dialog-hero'},{text:m.title+' confirmed in the demo. '+counts[m.id]+' / '+m.max+' completed.'},{text:'Total '+points()+' · Rank #'+oldRank+' → #'+newRank+(oldDistinct<4&&distinct()>=4?' · Explorer badge and +75 bonus unlocked!':''),className:'note'}];
+ dialog(finished()?'All activities complete!':'Milestone saved',detail,[{label:finished()?'Finish my journey →':'Next activity →',run:()=>finished()?completion():nextActivity()},{label:'View leaderboard',run:()=>{hideDialog();openPage('leaderboard');}}]);
 }
 document.querySelectorAll('[data-page]').forEach(button=>button.addEventListener('click',()=>openPage(button.dataset.page)));
-$('explore').addEventListener('click',()=>openPage('activities'));
+$('explore').addEventListener('click',()=>{if(finished())completion();else if(!counts._started)startJourney();else nextActivity();});
 $('prev').addEventListener('click',()=>{if(missionPage>0){missionPage--;render();}});$('next').addEventListener('click',()=>{if(missionPage<Math.ceil(missions.length/2)-1){missionPage++;render();}});
-$('reset').addEventListener('click',()=>{missions.forEach(m=>counts[m.id]=0);missionPage=0;page='home';save();render();status('Demo reset. Your sample points, rank and badges have restarted.');});
-$('close').addEventListener('click',()=>{if(closed)return;save();track('DEMO_JOURNEY_PAUSED',{status:distinct()>=4?'complete':'in_progress',xp_total:points(),rank:rank(),completed_activity_types:distinct()});try{if(window.AppICEWebBridge&&typeof AppICEWebBridge.onInAppDismiss==='function')AppICEWebBridge.onInAppDismiss(JSON.stringify({camp_id:config.campaign_id}));else{document.querySelector('.card').hidden=true;document.body.textContent='Demo saved. Reload to resume.';}closed=true;}catch(e){status('Progress saved. Please retry closing.');}});
-window.BankingGrowthDemo={getState:()=>({counts:Object.assign({},counts),points:points(),rank:rank(),distinct:distinct()})};
+$('reset').addEventListener('click',()=>{missions.forEach(m=>counts[m.id]=0);counts._started=false;counts._claimed=false;missionPage=0;page='home';save();render();status('Demo reset. Your sample points, rank and badges have restarted.');});
+$('launcher-dismiss').addEventListener('click',()=>{if(closed)return;save();track('DEMO_JOURNEY_PAUSED',{status:finished()?'complete':'in_progress',xp_total:points(),rank:rank(),completed_activity_types:distinct()});try{if(window.AppICEWebBridge&&typeof AppICEWebBridge.onInAppDismiss==='function')AppICEWebBridge.onInAppDismiss(JSON.stringify({camp_id:config.campaign_id}));else{$('launcher').hidden=true;document.querySelector('.card').hidden=true;document.body.classList.add('collapsed');}closed=true;}catch(e){status('Progress saved. Please retry closing.');}});
+function expandJourney(){
+ if(closed)return;
+ document.body.classList.remove('collapsed');$('launcher').hidden=true;$('launcher-open').setAttribute('aria-expanded','true');document.querySelector('.card').inert=false;
+ track('DEMO_JOURNEY_OPENED',{xp_total:points(),rank:rank()});
+ render();$('close').focus({preventScroll:true});
+}
+function minimizeJourney(){
+ if(closed)return;save();
+ // Minimize retains the WebView and progress. Only launcher X dismisses the campaign.
+ $('overlay').hidden=true;document.querySelector('.card').inert=true;
+ document.body.classList.add('collapsed');$('launcher').hidden=false;$('launcher-open').setAttribute('aria-expanded','false');
+ $('launcher-caption').textContent=points()>0?points()+' points · Rank #'+rank():'Activities · badges · leaderboard';
+ track('DEMO_JOURNEY_MINIMIZED',{status:finished()?'complete':'in_progress',xp_total:points(),rank:rank()});
+ $('launcher-open').focus({preventScroll:true});
+}
+$('launcher-open').addEventListener('click',expandJourney);$('launcher-label').addEventListener('click',expandJourney);$('close').addEventListener('click',minimizeJourney);
+$('launcher-caption').textContent=points()>0?points()+' points · Rank #'+rank():'Activities · badges · leaderboard';
+window.BankingGrowthDemo={getState:()=>({counts:Object.assign({},counts),points:points(),rank:rank(),distinct:distinct(),finished:finished(),claimed:counts._claimed===true,started:counts._started===true,expanded:!document.body.classList.contains('collapsed')})};
 save();render();
 })();
 </script>
