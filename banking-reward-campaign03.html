@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="ai_tag" content="ai_wv">
+<title>Banking Reward Campaign</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;-webkit-text-size-adjust:100%}body{--primary:#185abc;--surface:#eff5ff;--ink:#16365e;--muted:#6a7e99;--line:#d8e3f2;height:100dvh;padding:12px;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));background:transparent;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center}.card{position:relative;width:100%;max-width:430px;height:100%;max-height:800px;min-height:0;padding:20px;background:#fbfcff;border:1px solid var(--line);border-radius:24px;box-shadow:0 16px 50px #173d6720;display:flex;flex-direction:column;overflow:hidden}.close{position:absolute;top:10px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:var(--surface);color:var(--ink);font-size:24px;cursor:pointer}.brand{color:var(--primary);font-weight:850;font-size:19px;letter-spacing:-.5px;min-height:24px;margin-right:38px}.brand img{height:24px;max-width:130px;object-fit:contain}.label{font-size:9px;letter-spacing:1px;font-weight:750;color:var(--muted)}.header{flex-shrink:0}h1{font-size:27px;line-height:1.12;letter-spacing:-.7px;margin:10px 25px 8px 0}.intro{font-size:11px;line-height:1.5;color:var(--muted);margin:0}.campaign{flex-shrink:0;background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:13px;margin:14px 0 0}.campaign-top{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:11px}.phase{border-radius:20px;padding:4px 8px;background:#d9e8ff;color:var(--primary);font-size:9px;font-weight:750}.campaign-stats{display:flex;justify-content:space-between;margin-top:10px;align-items:end}.xp{font-size:33px;font-weight:850;letter-spacing:-1px;line-height:1}.xp small{font-size:11px;font-weight:500;letter-spacing:0;color:var(--muted)}.rank{font-size:20px;font-weight:750;text-align:right}.rank small{display:block;font-size:9px;color:var(--muted);font-weight:400;margin-top:3px}progress{height:5px;width:100%;display:block;border:0;border-radius:6px;overflow:hidden;margin-top:11px;appearance:none;-webkit-appearance:none;background:#d7e2f2;accent-color:var(--primary)}progress::-webkit-progress-bar{background:#d7e2f2}progress::-webkit-progress-value{background:var(--primary)}progress::-moz-progress-bar{background:var(--primary)}.tabs{display:flex;gap:5px;padding:10px 0;flex-shrink:0}.tab{flex:1;min-height:38px;padding:8px 3px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:11px;cursor:pointer}.tab[aria-selected=true]{background:var(--surface);color:var(--primary);font-weight:750}.content{display:flex;flex:1;min-height:0}.page{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}.dots{display:flex;gap:5px}.dot{flex:1;height:5px;border-radius:4px;background:#e0e7f0}.dot.done{background:var(--primary)}.dot.current{background:#e0b752}.task{border:1px solid var(--line);background:#fff;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:12px;flex:1;min-height:0}.task h2{font-size:24px;line-height:1.1;letter-spacing:-.5px;margin:0}.task p{font-size:12px;line-height:1.5;margin:0;color:var(--muted)}.task-stat{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:10px;background:var(--surface);font-size:12px}.task-stat strong{color:var(--primary)}button{font-family:inherit}.primary{width:100%;min-height:44px;padding:11px;border:0;border-radius:10px;background:var(--primary);color:white;font-size:12px;font-weight:750;cursor:pointer;flex-shrink:0}.secondary{min-height:40px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--ink);font-size:11px;cursor:pointer}.pager{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:10px;color:var(--muted)}button:disabled{opacity:.45;cursor:default}.board{flex:1;min-height:0;display:flex;flex-direction:column;gap:5px}.board-row{flex:1;min-height:0;display:flex;align-items:center;gap:10px;padding:8px 11px;border:1px solid var(--line);background:white;border-radius:10px;font-size:12px}.board-row.you{background:var(--surface);font-weight:800}.board-row .name{flex:1}.position{width:20px;color:var(--muted)}.note{font-size:10px;line-height:1.45;color:var(--muted);margin:0}.reward{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-align:center}.reward-icon{font-size:35px}.reward h2{margin:0;font-size:24px;line-height:1.15}.reward p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.tiers{font-size:11px;color:var(--ink);line-height:1.7}.controls{flex-shrink:0;border-top:1px solid var(--line);padding-top:10px;margin-top:12px}.control-row{display:flex;gap:8px}.control-row>.secondary:first-child{flex:1}.status{font-size:10px;color:var(--primary);line-height:1.4;min-height:28px;margin:10px 0 6px}.disclaimer{font-size:8px;line-height:1.4;color:var(--muted);margin:0}button:focus-visible{outline:3px solid #f1b44c;outline-offset:2px}[hidden]{display:none!important}
+@media(max-height:660px){.card{padding:14px;border-radius:18px}.brand{font-size:17px;min-height:20px}h1{font-size:22px;margin:7px 30px 6px 0}.intro{font-size:10px}.campaign{padding:10px;margin-top:9px}.campaign-stats{margin-top:7px}.xp{font-size:27px}.tabs{padding:7px 0}.tab{min-height:34px}.page{gap:8px}.task{padding:12px;gap:8px}.task h2{font-size:20px}.task p,.reward p{font-size:11px}.task-stat{padding:8px}.reward{padding:12px;gap:9px}.reward h2{font-size:21px}.reward-icon{font-size:26px}.controls{margin-top:8px;padding-top:7px}.status{font-size:9px;min-height:25px;margin:6px 0}.disclaimer{font-size:7px}.tiers{font-size:10px}}
+@media(max-height:600px){.header .intro{display:none}h1{font-size:20px;margin-bottom:5px}.campaign{padding:8px 10px;margin-top:7px}.campaign-stats{margin-top:5px}.xp{font-size:25px}.rank{font-size:17px}.task{padding:10px;gap:7px}.task h2{font-size:18px}.task>p{display:none}.task-stat{padding:7px 9px;font-size:11px}.task .label{font-size:8px}.reward-icon{display:none}.reward{gap:8px;padding:10px}.reward h2{font-size:20px}.reward p{font-size:10px;line-height:1.4}.tiers{font-size:10px}.tabs{padding:6px 0}.controls{margin-top:7px}.status{font-size:8px;min-height:22px}.disclaimer{font-size:7px}.pager{flex-shrink:0}}
+@media(orientation:landscape) and (max-height:500px){.card{max-width:800px;padding-left:45%}.header,.campaign,.tabs,.controls{position:absolute;left:14px;width:calc(43% - 14px)}.header{top:12px}.header .intro{display:none}h1{font-size:20px}.campaign{top:77px;margin:0}.tabs{top:201px;padding:0}.controls{bottom:12px;border:0;margin:0;padding:0}.content{padding:0}.task{padding:12px}.task h2{font-size:20px}.board-row{font-size:11px;padding:4px 8px}.reward{gap:8px}.reward-icon{display:none}.status{font-size:8px;min-height:22px}.disclaimer{font-size:7px}.control-row .secondary{min-height:34px;padding:6px;font-size:9px}}
+
+.dismiss-launcher{position:absolute;right:0;top:-10px;z-index:1;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;background:white;color:var(--ink);font-size:23px;line-height:1;cursor:pointer;box-shadow:0 2px 10px #173d671a}.launcher{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(28px,env(safe-area-inset-bottom));z-index:20}.launch{touch-action:none;user-select:none;-webkit-user-select:none;border:0;background:transparent;display:flex;align-items:center;gap:12px;padding:8px;cursor:pointer;color:var(--ink)}.launch-tip{display:flex;flex-direction:column;text-align:left;gap:5px;padding:12px 16px;border:1px solid var(--line);border-radius:16px;background:white;box-shadow:0 6px 24px #173d671a}.launch-tip strong{font-size:14px}.launch-tip small{font-size:12px;color:var(--muted)}.launch-orb{will-change:transform;width:72px;height:72px;border-radius:50%;background:linear-gradient(145deg,#398bff,var(--primary));border:4px solid white;box-shadow:0 6px 24px #185abc45;display:flex;flex-direction:column;align-items:center;justify-content:center;color:white;animation:reward-float 2.6s ease-in-out infinite}.launch-orb>span{font-size:30px;line-height:1;color:#ffe49a}.launch-orb small{font-size:10px;font-weight:800;letter-spacing:1px;margin-top:3px}@keyframes reward-float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.05)}}@media(prefers-reduced-motion:reduce){.launch-orb{animation:none}}@media(max-width:340px){.launch-tip{padding:10px}.launch-tip strong{font-size:12px}}[hidden]{display:none!important}
+
+.celebration{position:absolute;inset:0;z-index:50;display:flex;flex-direction:column;background:white;color:#232035;animation:win-pop .4s cubic-bezier(.16,1.3,.4,1)}.win-hero{position:relative;flex:1;min-height:0;max-height:300px;background:linear-gradient(135deg,#9935b5,#542698);color:white;padding:22px 20px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}.win-close{position:absolute;right:12px;top:12px;border:1px solid #ffffff60;border-radius:50%;width:32px;height:32px;background:#ffffff15;color:white;font-size:24px;cursor:pointer}.win-kicker{font-size:10px;font-weight:800;letter-spacing:2px;margin-right:20px}.win-trophy{display:grid;place-items:center;width:70px;height:70px;border-radius:50%;background:#ffe6a0;box-shadow:0 0 0 9px #ffffff15;font-size:36px;animation:trophy-pop .6s .1s both}.win-hero h2{font-size:clamp(22px,4.5vh,31px);margin:2px 0}.win-hero p{font-size:13px;margin:0}.win-hero small{font-size:11px;color:#eee0ff}.win-dots{display:flex;gap:6px;width:80%;margin-top:2px}.win-dots i{height:5px;flex:1;background:#ffffff35;border-radius:5px}.win-dots i.done{background:#ffe49a}.win-body{padding:18px 22px;display:flex;flex-direction:column;gap:12px;flex-shrink:0}.win-stats{display:flex;justify-content:space-between;gap:20px}.win-stats>div{display:flex;flex-direction:column;gap:3px}.win-stats>div:last-child{text-align:right}.win-stats span,.win-stats small{font-size:10px;color:#77717e;letter-spacing:1px;font-weight:700}.win-stats strong{font-size:34px;line-height:1.1}.win-stats .win-earned{color:#8d30ae}.win-earned b{font-weight:850}.win-earned small{color:#8d30ae;font-size:14px;letter-spacing:0}.win-note{font-size:11px;margin:0;color:#77717e;border-top:1px solid #eee;padding-top:10px}.win-rank{font-size:12px;text-align:center;font-weight:700;color:#76528c}.win-next{background:#f4edf8;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:5px;color:#632e89}.win-next span{font-size:9px;font-weight:800;letter-spacing:1.5px}.win-next strong{font-size:14px}.celebration .primary{background:linear-gradient(100deg,#9632b3,#702ca3);font-size:14px}.celebration .secondary{font-size:13px;color:#632e89}.confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}.confetti i{position:absolute;top:-15px;width:8px;height:13px;background:#ffe49a;animation:confetti-fall 2.7s ease-out both}.confetti i:nth-child(3n){background:#c997de}.confetti i:nth-child(4n){background:#e8d7f2;border-radius:50%}@keyframes confetti-fall{to{transform:translateY(850px) rotate(650deg);opacity:0}}@keyframes win-pop{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}@keyframes trophy-pop{from{transform:scale(.1) rotate(-20deg)}to{transform:scale(1) rotate(0)}}@media(max-height:650px){.win-hero{gap:6px;padding:15px}.win-trophy{width:48px;height:48px;font-size:26px}.win-body{gap:8px;padding:12px 18px}.win-stats strong{font-size:28px}.win-next{padding:8px}.win-kicker{font-size:8px}.celebration button{min-height:36px;padding:8px}}@media(prefers-reduced-motion:reduce){.celebration,.win-trophy{animation:none}.confetti{display:none}}
+</style>
+</head>
+<body>
+<div id="launcher" class="launcher"><button id="dismiss-launcher" class="dismiss-launcher" aria-label="Close in-app campaign">×</button><button id="launch" class="launch" aria-label="Open reward journey"><span class="launch-tip"><strong>Tap to earn points</strong><small id="launch-summary"></small></span><span class="launch-orb"><span aria-hidden="true">★</span><small>EARN</small></span></button></div>
+<main class="card" id="journey" hidden aria-label="Your 10-day reward journey">
+<header class="header"><div class="brand"><img id="logo" alt="Campaign brand" hidden><span id="brand-name" hidden></span></div><button id="close" class="close" aria-label="Minimize reward journey">×</button><h1 id="campaign-title"></h1><p class="intro">Complete tasks. Earn points. Final ranking decides the reward.</p></header>
+<section class="campaign"><div class="campaign-top"><strong id="day"></strong><span id="phase" class="phase"></span></div><div class="campaign-stats"><div class="xp"><span id="points">0</span> <small>points</small></div><div class="rank">#<span id="rank">6</span><small id="rank-label">provisional rank</small></div></div><progress id="campaign-progress" max="10" value="1" aria-label="Campaign time elapsed"></progress></section>
+<nav class="tabs" role="tablist" aria-label="Campaign sections"><button id="tab-tasks" class="tab" role="tab" aria-controls="tasks" aria-selected="true" data-page="tasks">Tasks</button><button id="tab-leaderboard" class="tab" role="tab" aria-controls="leaderboard" aria-selected="false" data-page="leaderboard">Leaderboard</button><button id="tab-rewards" class="tab" role="tab" aria-controls="rewards" aria-selected="false" data-page="rewards">Rewards</button></nav>
+<div class="content">
+<section id="tasks" class="page" role="tabpanel" aria-labelledby="tab-tasks"><div id="dots" class="dots" aria-hidden="true"></div><div class="task"><span id="step-label" class="label"></span><h2 id="step-title"></h2><p id="step-description"></p><div class="task-stat"><span id="step-count"></span><strong id="step-points"></strong></div><button id="complete" class="primary"></button></div><div class="pager"><button id="prev" class="secondary">← Back</button><span id="task-total"></span><button id="next" class="secondary">Next →</button></div></section>
+<section id="leaderboard" class="page" role="tabpanel" aria-labelledby="tab-leaderboard" hidden><p id="board-caption" class="label"></p><div id="board" class="board"></div><p class="note">Fictional peers in a sample cohort. Ties place sample members before you. Live rewards require backend-verified scores and final rankings.</p></section>
+<section id="rewards" class="page" role="tabpanel" aria-labelledby="tab-rewards" hidden><div class="reward"><div id="reward-icon" class="reward-icon" aria-hidden="true">🔒</div><h2 id="reward-title"></h2><p id="reward-description"></p><div id="reward-tiers" class="tiers"></div><button id="settle" class="primary" hidden>Demo: confirm final rankings</button><button id="claim" class="primary" hidden>Demo: confirm reward received</button></div><p class="note">Illustrative prizes only. No real cashback or bank transaction is created.</p></section>
+</div>
+<footer class="controls"><button id="finish" class="primary" hidden>Confirm completed tasks &amp; minimize</button><div class="control-row"><button id="advance" class="secondary"></button><button id="reset" class="secondary">Reset demo</button></div><p id="status" class="status" role="status" aria-live="polite"></p><p id="storage-note" class="disclaimer">DEMO MODE · Local progress · No real transfers, rewards, or customer rankings.</p></footer>
+<section id="celebration" class="celebration" role="dialog" aria-modal="true" aria-labelledby="win-title" hidden>
+<div id="confetti" class="confetti" aria-hidden="true"></div>
+<div class="win-hero"><button id="win-close" class="win-close" aria-label="Close points celebration">×</button><span class="win-kicker">A LITTLE WIN. A STEP AHEAD.</span><div class="win-trophy" aria-hidden="true">🏆</div><h2 id="win-title"></h2><p id="win-task"></p><div id="win-dots" class="win-dots" aria-hidden="true"></div><small id="win-progress"></small></div>
+<div class="win-body"><div class="win-stats"><div><span>YOU EARNED</span><strong class="win-earned">+<b id="win-earned">0</b><small> pts</small></strong></div><div><span>TOTAL BALANCE</span><strong id="win-total">0</strong><small>POINTS</small></div></div><p class="win-note">Added to your demo rewards balance</p><div id="win-rank" class="win-rank"></div><div class="win-next"><span>YOUR NEXT STEP</span><strong id="win-next"></strong></div><button id="win-continue" class="primary">Continue →</button><button id="win-board" class="secondary">View leaderboard</button></div>
+</section>
+</main>
+<!-- Edit this configuration to change campaign length, task counts, points, prizes and branding. -->
+<script id="campaign-config" type="application/json">
+{
+ "id": "banking_reward_10_days_5_stages_v2",
+ "campaign_id": "{{CAMP_ID}}",
+ "title": "Your 10-day reward journey",
+ "duration_days": 10,
+ "brand": {
+  "name": "",
+  "logo_url": "",
+  "primary": "#185abc",
+  "surface": "#eff5ff"
+ },
+ "steps": [
+  {
+   "id": "transfer",
+   "title": "Make one transfer",
+   "description": "Simulate one verified successful transfer of ₹100.",
+   "target": 1,
+   "points": 50,
+   "event": "UPI_TXN_SUCCESS",
+   "attributes": {
+    "amount": 100,
+    "merchant_cat": "demo_transfer"
+   }
+  },
+  {
+   "id": "bills",
+   "title": "Pay a utility bill",
+   "description": "Simulate one successful electricity bill payment of ₹100.",
+   "target": 1,
+   "points": 50,
+   "event": "BILL_PAYMENT_SUCCESS",
+   "attributes": {
+    "amount": 100,
+    "biller_cat": "electricity"
+   }
+  },
+  {
+   "id": "goal",
+   "title": "Create a savings goal",
+   "description": "Simulate creating an emergency savings goal. No money is deposited.",
+   "target": 1,
+   "points": 50,
+   "event": "GOAL_CREATED",
+   "attributes": {
+    "goal_type": "emergency",
+    "target_amt": 5000
+   }
+  },
+  {
+   "id": "security",
+   "title": "Secure your account",
+   "description": "Simulate enabling two-factor authentication. Your account settings do not change.",
+   "target": 1,
+   "points": 50,
+   "event": "SEC_2FA_ENABLED",
+   "attributes": {
+    "method": "authenticator"
+   }
+  },
+  {
+   "id": "lessons",
+   "title": "Complete a safety lesson",
+   "description": "Simulate finishing one financial-safety lesson.",
+   "target": 1,
+   "points": 50,
+   "event": "EDU_LESSON_COMPLETE",
+   "attributes": {}
+  }
+ ],
+ "prizes": [
+  {
+   "rank": 1,
+   "label": "₹100 cashback"
+  },
+  {
+   "rank": 2,
+   "label": "₹50 cashback"
+  },
+  {
+   "rank": 3,
+   "label": "₹25 cashback"
+  }
+ ],
+ "peers": [
+  {
+   "id": "p1",
+   "name": "Cedar",
+   "final_score": 225
+  },
+  {
+   "id": "p2",
+   "name": "Maple",
+   "final_score": 200
+  },
+  {
+   "id": "p3",
+   "name": "River",
+   "final_score": 175
+  },
+  {
+   "id": "p4",
+   "name": "Willow",
+   "final_score": 125
+  },
+  {
+   "id": "p5",
+   "name": "Aspen",
+   "final_score": 75
+  }
+ ]
+}
+</script>
+<script>
+(function(){
+'use strict';
+const config=JSON.parse(document.getElementById('campaign-config').textContent),$=id=>document.getElementById(id);
+const storageKey='appice:reward-demo:'+config.id;
+// Demo-only storage scope. Production needs per-customer backend state.
+let state={day:1,phase:'active',counts:{},visit_days:[],final_board:null,claimed:false};
+let page='tasks',step=0,closed=false;
+try{
+ const saved=JSON.parse(localStorage.getItem(storageKey)||'null');
+ if(saved&&Number.isInteger(saved.day)&&saved.day>=1&&saved.day<=config.duration_days&&['active','ended','settled'].includes(saved.phase)&&saved.counts&&Array.isArray(saved.visit_days)){
+  config.steps.forEach(t=>{state.counts[t.id]=Number.isInteger(saved.counts[t.id])&&saved.counts[t.id]>=0&&saved.counts[t.id]<=t.target?saved.counts[t.id]:0;});
+  state.day=saved.day;state.visit_days=Array.from(new Set(saved.visit_days.filter(d=>Number.isInteger(d)&&d>=1&&d<=state.day)));state.phase=saved.phase;
+  if(saved.phase==='settled'&&Array.isArray(saved.final_board)&&saved.final_board.length===config.peers.length+1&&saved.final_board.some(r=>r.id==='you')){state.final_board=saved.final_board;state.claimed=saved.claimed===true;}else if(saved.phase==='settled')state.phase='ended';
+ }
+}catch(e){}
+config.steps.forEach(t=>{if(!Number.isInteger(state.counts[t.id]))state.counts[t.id]=0;});
+const uuid=()=>window.crypto&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+function points(){return config.steps.reduce((sum,t)=>sum+(state.counts[t.id]===t.target?t.points:0),0);}
+function completed(){return config.steps.filter(t=>state.counts[t.id]===t.target).length;}
+function liveBoard(){return config.peers.map(p=>({id:p.id,name:p.name,score:Math.floor(p.final_score*state.day/config.duration_days)})).concat({id:'you',name:'You',score:points()}).sort((a,b)=>b.score-a.score||((a.id==='you')-(b.id==='you'))||a.id.localeCompare(b.id));}
+function board(){return state.final_board||liveBoard();}
+function rank(){return board().findIndex(r=>r.id==='you')+1;}
+function prize(){return config.prizes.find(p=>p.rank===rank());}
+function status(text){$('status').textContent=text;}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));$('storage-note').textContent='DEMO ONLY · Progress saved locally · No real payments or rewards.';}catch(e){$('storage-note').textContent='DEMO ONLY · Storage unavailable; progress may reset.';}}
+function track(event,attrs){const payload={event,attributes:Object.assign({event_id:uuid(),campaign_id:config.campaign_id,quest_id:config.id,cohort:'demo_ntb',demo:true,campaign_day:state.day},attrs||{})};if(window.AppICEWebBridge&&typeof AppICEWebBridge.trackEvent==='function'){try{AppICEWebBridge.trackEvent(JSON.stringify(payload));}catch(e){console.warn('SDK tracking unavailable',e);}}else console.log('Local demo event',payload);}
+function open(name){page=name;render();}
+let boundsFrame=0;
+function reportBounds(){
+ cancelAnimationFrame(boundsFrame);
+ boundsFrame=requestAnimationFrame(()=>{
+  if(!window.AppICEWebBridge||typeof AppICEWebBridge.setInteractionBounds!=='function')return;
+  const rect=$('launcher').getBoundingClientRect();
+  AppICEWebBridge.setInteractionBounds(JSON.stringify({minimized:$('journey').hidden,x:rect.left-12,y:rect.top-16,width:rect.width+24,height:rect.height+28,viewport_width:innerWidth,viewport_height:innerHeight}));
+ });
+}
+window.addEventListener('load',()=>{reportBounds();[100,500,1500].forEach(delay=>setTimeout(reportBounds,delay));});
+function progressPayload(){return {quest_id:config.id,status:completed()===config.steps.length?'complete':'in_progress',xp_total:points(),rank:rank(),completed_steps:completed(),total_steps:config.steps.length,steps:config.steps.map(t=>({step_id:t.id,title:t.title,status:state.counts[t.id]===t.target?'complete':'in_progress',points:t.points,completed_count:state.counts[t.id],target_count:t.target})),demo:true};}
+function syncProgress(){
+ if(window.AppICEWebBridge&&typeof AppICEWebBridge.handleInAppBodyClickCallback==='function'){
+  try{AppICEWebBridge.handleInAppBodyClickCallback(JSON.stringify({camp_id:config.campaign_id,et:'gamification_progress',aurl:'',cdata:{gamification:progressPayload()}}));}
+  catch(e){status('Unable to update the app. Please retry minimizing.');return false;}
+ }
+ return true;
+}
+function minimize(){save();if(!syncProgress())return;$('journey').hidden=true;$('launcher').hidden=false;$('launch').focus();reportBounds();}
+$('dismiss-launcher').addEventListener('click',()=>{
+ save();if(!syncProgress())return;
+ try{
+  if(window.AppICEWebBridge&&typeof AppICEWebBridge.onInAppDismiss==='function')AppICEWebBridge.onInAppDismiss(JSON.stringify({camp_id:config.campaign_id}));
+  closed=true;$('launcher').hidden=true;$('journey').hidden=true;
+ }catch(e){status('Unable to close. Please try again.');}
+});
+let drag=null,suppressOpen=false;
+$('launch').addEventListener('pointerdown',e=>{
+ if(e.button!==0)return;
+ const box=$('launcher').getBoundingClientRect();
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,left:box.left,top:box.top,moved:false};
+ suppressOpen=false;
+ $('launch').setPointerCapture(e.pointerId);
+});
+$('launch').addEventListener('pointermove',e=>{
+ if(!drag||drag.id!==e.pointerId)return;
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(Math.hypot(dx,dy)>6)drag.moved=true;
+ if(!drag.moved)return;
+ const widget=$('launcher'),box=widget.getBoundingClientRect();
+ widget.style.right='auto';widget.style.bottom='auto';
+ widget.style.left=Math.max(8,Math.min(innerWidth-box.width-8,drag.left+dx))+'px';
+ widget.style.top=Math.max(18,Math.min(innerHeight-box.height-12,drag.top+dy))+'px';reportBounds();
+});
+function endDrag(e){
+ if(!drag||drag.id!==e.pointerId)return;
+ suppressOpen=drag.moved;drag=null;
+ if($('launch').hasPointerCapture(e.pointerId))$('launch').releasePointerCapture(e.pointerId);
+}
+$('launch').addEventListener('pointerup',endDrag);
+$('launch').addEventListener('pointercancel',endDrag);
+window.addEventListener('resize',()=>{const widget=$('launcher');widget.style.left='';widget.style.top='';widget.style.right='';widget.style.bottom='';reportBounds();});
+$('launch').addEventListener('click',()=>{if(suppressOpen){suppressOpen=false;return;}$('launcher').hidden=true;$('journey').hidden=false;render();$('close').focus();reportBounds();});
+function render(){
+ $('launch-summary').textContent=points()+' points · Rank #'+rank();
+ $('finish').hidden=completed()!==config.steps.length;
+ $('day').textContent='Day '+state.day+' of '+config.duration_days;$('phase').textContent=state.phase==='active'?'ACTIVE':state.phase==='ended'?'AWAITING FINAL RANK':'FINAL RESULTS';$('points').textContent=points();$('rank').textContent=rank();$('rank-label').textContent=state.phase==='settled'?'final rank':'provisional rank';$('campaign-progress').max=config.duration_days;$('campaign-progress').value=state.day;
+ ['tasks','leaderboard','rewards'].forEach(id=>{$(id).hidden=page!==id;$('tab-'+id).setAttribute('aria-selected',String(page===id));});
+ const task=config.steps[step],count=state.counts[task.id],done=count===task.target;
+ $('step-label').textContent='TASK '+(step+1)+' OF '+config.steps.length;$('step-title').textContent=task.title;$('step-description').textContent=task.description;$('step-count').textContent=count+' / '+task.target+' completed';$('step-points').textContent=done?'+'+task.points+' earned':'+'+task.points+' on completion';
+ const visited=task.id==='visits'&&state.visit_days.includes(state.day);
+ $('complete').disabled=closed||done||state.phase!=='active'||visited;
+ $('complete').textContent=done?'Task completed ✓':state.phase!=='active'?'Campaign ended':visited?'Today’s visit counted':'Demo: confirm one activity';
+ $('prev').disabled=step===0;$('next').disabled=step===config.steps.length-1;$('task-total').textContent=completed()+' / '+config.steps.length+' tasks done';
+ $('dots').replaceChildren();config.steps.forEach((t,i)=>{const dot=document.createElement('span');dot.className='dot'+(state.counts[t.id]===t.target?' done':i===step?' current':'');$('dots').append(dot);});
+ $('board-caption').textContent=state.phase==='settled'?'FINAL · SAMPLE COHORT':'LIVE DEMO · RANK MAY CHANGE';$('board').replaceChildren();board().forEach((r,i)=>{const row=document.createElement('div');row.className='board-row'+(r.id==='you'?' you':'');const pos=document.createElement('span');pos.className='position';pos.textContent='#'+(i+1);const name=document.createElement('span');name.className='name';name.textContent=r.name;const score=document.createElement('strong');score.textContent=r.score+' pts';row.append(pos,name,score);$('board').append(row);});
+ $('reward-tiers').textContent=config.prizes.map(p=>'Rank #'+p.rank+': '+p.label).join(' · ');
+ $('settle').hidden=state.phase!=='ended';$('claim').hidden=state.phase!=='settled'||!prize();$('claim').disabled=state.claimed;$('claim').textContent=state.claimed?'Demo reward received ✓':'Demo: confirm reward received';
+ if(state.phase==='active'){$('reward-icon').textContent='🔒';$('reward-title').textContent='Rewards unlock after day '+config.duration_days;$('reward-description').textContent='Finish tasks during the campaign. Final ranking—not an early provisional rank—determines your prize.';}
+ else if(state.phase==='ended'){$('reward-icon').textContent='⏳';$('reward-title').textContent='Campaign ended. Scores frozen.';$('reward-description').textContent='The backend must verify scores and publish final results. Use the demo control to simulate this step.';}
+ else{$('reward-icon').textContent=prize()?'🏆':'✓';$('reward-title').textContent=prize()?(state.claimed?'Demo reward received':prize().label):'No prize this cycle';$('reward-description').textContent='Final demo rank #'+rank()+' with '+points()+' points. '+(prize()?'Your simulated allocation: '+prize().label+'. No money is credited.':'Only the configured prize ranks receive a reward.');}
+ $('advance').disabled=state.phase!=='active';$('advance').textContent=state.phase!=='active'?'Campaign time ended':state.day===config.duration_days?'Demo: end day '+config.duration_days:'Demo: advance to day '+(state.day+1);
+}
+let winFrame=0;
+function showCelebration(task){
+ const allDone=completed()===config.steps.length;
+ $('win-title').textContent=allDone?'Journey complete!':'Stage '+(step+1)+' complete!';
+ $('win-task').textContent=task.title;
+ $('win-progress').textContent=completed()+' of '+config.steps.length+' stages completed · 10-day journey';
+ $('win-next').textContent=allDone?'Confirm your points and return to the app':(config.steps.find(t=>state.counts[t.id]<t.target)||task).title;
+ $('win-continue').textContent=allDone?'Confirm & minimize →':'Continue →';
+ $('win-rank').textContent=(completed()>=4?'★ Gold':completed()>=2?'★ Silver':'★ Starter')+' · Leaderboard #'+rank();
+ $('win-dots').replaceChildren();config.steps.forEach(t=>{const dot=document.createElement('i');dot.className=state.counts[t.id]===t.target?'done':'';$('win-dots').append(dot);});
+ $('confetti').replaceChildren();for(let i=0;i<34;i++){const piece=document.createElement('i');piece.style.left=(Math.random()*100)+'%';piece.style.animationDelay=(Math.random()*.5)+'s';$('confetti').append(piece);}
+ $('celebration').hidden=false;
+ $('win-continue').focus();
+ const started=performance.now();cancelAnimationFrame(winFrame);
+ function count(now){const pct=Math.min(1,(now-started)/700);$('win-earned').textContent=Math.round(task.points*pct);$('win-total').textContent=Math.round(points()-task.points+task.points*pct);if(pct<1)winFrame=requestAnimationFrame(count);}
+ winFrame=requestAnimationFrame(count);
+ syncProgress();
+}
+function closeCelebration(){cancelAnimationFrame(winFrame);$('celebration').hidden=true;$('complete').focus();}
+$('win-close').addEventListener('click',closeCelebration);
+$('win-continue').addEventListener('click',()=>{closeCelebration();if(completed()===config.steps.length){track('DEMO_TASKS_CONFIRMED',progressPayload());minimize();}else{step=config.steps.findIndex(t=>state.counts[t.id]<t.target);open('tasks');}});
+$('win-board').addEventListener('click',()=>{closeCelebration();open('leaderboard');});
+$('celebration').addEventListener('keydown',e=>{if(e.key==='Escape')closeCelebration();if(e.key==='Tab'){const buttons=[$('win-close'),$('win-continue'),$('win-board')],first=buttons[0],last=buttons[2];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
+$('complete').addEventListener('click',()=>{
+ const task=config.steps[step];if(closed||state.phase!=='active'||state.counts[task.id]>=task.target)return;
+ if(task.id==='visits'&&state.visit_days.includes(state.day))return;
+ if(task.id==='visits')state.visit_days.push(state.day);
+ state.counts[task.id]++;const done=state.counts[task.id]===task.target;save();
+ const attrs=Object.assign({},task.attributes,{step_id:task.id,status:done?'complete':'in_progress',action_id:uuid(),completed_count:state.counts[task.id],target_count:task.target});
+ if(task.id==='lessons')attrs.lesson_id='demo_lesson_'+state.counts[task.id];
+ track(task.event,attrs);
+ if(done){track('ONB_QUEST_STEP',{step_id:task.id,status:'complete',points_earned:task.points,xp_total:points()});track('DEMO_LEADERBOARD_UPDATED',{xp_total:points(),rank:rank()});}
+ render();status(done?'Task complete! +'+task.points+' points added once. Rewards stay locked until final results.':'Progress saved: '+state.counts[task.id]+'/'+task.target+'. No task points until all required actions are complete.');
+ if(done)showCelebration(task);
+});
+$('prev').addEventListener('click',()=>{if(step>0){step--;render();}});$('next').addEventListener('click',()=>{if(step<config.steps.length-1){step++;render();}});
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.page)));
+$('advance').addEventListener('click',()=>{if(closed||state.phase!=='active')return;if(state.day<config.duration_days){state.day++;save();render();status('Demo day advanced. Sample peer scores also update; your rank may change.');}else{state.phase='ended';save();track('DEMO_CAMPAIGN_ENDED',{status:'complete',xp_total:points(),completed_steps:completed()});open('rewards');status('Campaign ended. Activities are locked. Final ranking confirmation is still pending.');}});
+$('settle').addEventListener('click',()=>{if(closed||state.phase!=='ended')return;state.final_board=liveBoard();state.phase='settled';save();track('DEMO_CAMPAIGN_SETTLED',{status:'complete',xp_total:points(),rank:rank(),reward_label:prize()?prize().label:'none'});render();status('Final rankings published in the demo. Only eligible ranks receive a simulated reward.');});
+$('claim').addEventListener('click',()=>{if(closed||state.phase!=='settled'||state.claimed||!prize())return;state.claimed=true;save();track('DEMO_REWARD_RECEIVED',{status:'complete',rank:rank(),reward_label:prize().label,source_event:'DEMO_CAMPAIGN_SETTLED'});render();status('Demo reward marked received once. No real cashback has been credited.');});
+$('reset').addEventListener('click',()=>{state={day:1,phase:'active',counts:{},visit_days:[],final_board:null,claimed:false};config.steps.forEach(t=>state.counts[t.id]=0);step=0;page='tasks';save();render();status('Demo campaign restarted. Points, tasks and results reset.');});
+$('finish').addEventListener('click',()=>{
+ if(completed()!==config.steps.length)return;
+ track('DEMO_TASKS_CONFIRMED',progressPayload());
+ minimize();
+});
+$('close').addEventListener('click',()=>{track('DEMO_CAMPAIGN_PAUSED',{step_id:config.steps[step].id,status:'in_progress',xp_total:points(),rank:rank(),completed_steps:completed()});minimize();});
+$('campaign-title').textContent=config.title;$('brand-name').textContent=config.brand.name;
+['primary','surface'].forEach(name=>{if(/^#[0-9a-f]{6}$/i.test(config.brand[name]))document.body.style.setProperty('--'+name,config.brand[name]);});
+if(config.brand.logo_url&&/^https:\/\//i.test(config.brand.logo_url)){$('logo').src=config.brand.logo_url;$('logo').hidden=false;$('brand-name').hidden=true;$('logo').addEventListener('error',()=>{$('logo').hidden=true;$('brand-name').hidden=false;});}
+window.BankingRewardDemo={getState:()=>({day:state.day,phase:state.phase,counts:Object.assign({},state.counts),points:points(),rank:rank(),claimed:state.claimed,completed:completed()})};
+save();render();status(state.phase==='active'?'Demo task progress is saved locally. Completing every task early does not end the campaign.':'Saved campaign restored. Open Rewards to view its settlement status.');
+})();
+</script>
+</body>
+</html>
